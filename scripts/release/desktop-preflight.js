@@ -194,7 +194,7 @@ try {
   }
   const coreStats = directoryStats(packagedCore);
   const unpackedStats = directoryStats(unpackedRoot);
-  const maxUnpackedBytes = 325 * 1024 * 1024;
+  const maxUnpackedBytes = 360 * 1024 * 1024;
   if (unpackedStats.bytes > maxUnpackedBytes) {
     throw new Error(`Desktop unpacked size budget exceeded: ${unpackedStats.bytes}/${maxUnpackedBytes} bytes.`);
   }

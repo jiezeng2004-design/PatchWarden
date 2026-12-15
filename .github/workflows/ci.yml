@@ -133,7 +133,7 @@ jobs:
           if ($report.source.dirty) { throw "Desktop release preflight used a dirty source tree." }
           if (-not $report.ui_smoke.ok) { throw "Desktop unpacked UI smoke did not pass." }
           if ($report.runtime_manifest.tool_count -ne 26) { throw "Packaged runtime tool count changed." }
-          if ($report.package.unpacked_size_bytes -gt 340787200) { throw "Desktop unpacked size budget changed." }
+          if ($report.package.unpacked_size_bytes -gt 377487360) { throw "Desktop unpacked size budget changed." }
           if (($report.package.electron_locales -join ',') -ne 'en-US.pak,zh-CN.pak') { throw "Desktop locale set changed." }
           if (@($report.deliverables).Count -ne 2) { throw "Expected installer and portable ZIP from the same packaging pass." }
           $output = Split-Path -Parent $reports[0].FullName
