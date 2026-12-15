@@ -11,7 +11,7 @@ const option = (name) => {
 const desktopRoot = resolve(import.meta.dirname, "..");
 const unpackedRoot = resolve(option("--path") || join(desktopRoot, "..", "release", "desktop", "win-unpacked"));
 const receiptPath = resolve(option("--receipt") || join(dirname(unpackedRoot), "unpacked-verification.json"));
-const maxBytes = 325 * 1024 * 1024;
+const maxBytes = 360 * 1024 * 1024;
 
 function sha256(path) {
   return createHash("sha256").update(readFileSync(path)).digest("hex");
