@@ -4,25 +4,25 @@
   <strong>English</strong> · <a href="./README.md">简体中文</a>
 </p>
 
-[![Latest release](https://img.shields.io/github/v/release/jiezeng2004-design/PatchWarden?label=release)](https://github.com/jiezeng2004-design/PatchWarden/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/yistar04/PatchWarden?label=release)](https://github.com/yistar04/PatchWarden/releases/latest)
 [![Node.js >= 20](https://img.shields.io/badge/Node.js-%3E%3D20-339933.svg)](https://nodejs.org/)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4.svg)](https://github.com/jiezeng2004-design/PatchWarden/releases/latest)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4.svg)](https://github.com/yistar04/PatchWarden/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **Turn an approved ChatGPT plan into workspace-scoped local work, then get verification and audit evidence back.**
 
 PatchWarden connects ChatGPT to a local coding agent such as Codex CLI, Claude Code, or OpenCode. It keeps the agent inside a dedicated workspace, runs only configured verification commands, and records what changed. It is a guarded task bridge, not a general remote shell.
 
-[Download the latest Windows release](https://github.com/jiezeng2004-design/PatchWarden/releases/latest) · [5-minute start](#5-minute-quick-start) · [Connect ChatGPT](#connect-chatgpt-with-secure-mcp-tunnel) · [Troubleshooting](#troubleshooting)
+[Download the latest Windows release](https://github.com/yistar04/PatchWarden/releases/latest) · [5-minute start](#5-minute-quick-start) · [Connect ChatGPT](#connect-chatgpt-with-secure-mcp-tunnel) · [Troubleshooting](#troubleshooting)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jiezeng2004-design/PatchWarden/main/docs/assets/PatchWarden_Demo_Highlight.gif" width="800" alt="53-second PatchWarden workflow demo: plan in ChatGPT, execute with a local agent, verify and audit the result">
+  <img src="https://raw.githubusercontent.com/yistar04/PatchWarden/main/docs/assets/PatchWarden_Demo_Highlight.gif" width="800" alt="53-second PatchWarden workflow demo: plan in ChatGPT, execute with a local agent, verify and audit the result">
 </p>
 
 <p align="center"><sub>53-second real workflow demo. Sensitive keys, tunnel IDs, and account identifiers are masked.</sub></p>
 
 > [!NOTE]
-> This guide was validated against **PatchWarden v1.6.7** on 2026-07-28. Use the stable [latest release](https://github.com/jiezeng2004-design/PatchWarden/releases/latest) link for downloads.
+> This guide was validated against **PatchWarden v1.6.7** on 2026-07-28. Use the stable [latest release](https://github.com/yistar04/PatchWarden/releases/latest) link for downloads.
 
 ## What you get
 
@@ -52,7 +52,7 @@ This path proves that PatchWarden, your workspace, and a local agent are ready. 
 
 ### 1. Download and verify
 
-Open [Releases](https://github.com/jiezeng2004-design/PatchWarden/releases/latest) and download the Windows x64 assets listed on the current release page:
+Open [Releases](https://github.com/yistar04/PatchWarden/releases/latest) and download the Windows x64 assets listed on the current release page:
 
 - `PatchWarden-Setup-<release-version>-x64.exe` for the installer.
 - `PatchWarden-Portable-<release-version>-x64.zip` for the portable build.
@@ -252,7 +252,7 @@ For the tunnel setup documented here, choose **No Auth**. Do not enter `CONTROL_
 The desktop release is the shortest path for beginners. For development, these commands match the repository's current Windows PowerShell workflow:
 
 ```powershell
-git clone https://github.com/jiezeng2004-design/PatchWarden.git
+git clone https://github.com/yistar04/PatchWarden.git
 cd .\PatchWarden
 npm.cmd ci
 npm.cmd run build
@@ -283,8 +283,8 @@ Keep the Watcher window running while using the MCP server.
 
 ## Official links
 
-- [PatchWarden repository](https://github.com/jiezeng2004-design/PatchWarden)
-- [Latest PatchWarden release](https://github.com/jiezeng2004-design/PatchWarden/releases/latest)
+- [PatchWarden repository](https://github.com/yistar04/PatchWarden)
+- [Latest PatchWarden release](https://github.com/yistar04/PatchWarden/releases/latest)
 - [PatchWarden tutorial site](https://patchwarden-showcase-redesign.yistart.chatgpt.site/)
 - [OpenAI Tunnels](https://platform.openai.com/settings/organization/tunnels)
 - [OpenAI organization API keys](https://platform.openai.com/settings/organization/api-keys)

@@ -8,7 +8,7 @@ describe("desktop external navigation allowlist", () => {
       "https://platform.openai.com/settings/organization/tunnels",
       "https://developers.openai.com/api/docs/guides/secure-mcp-tunnels",
       "https://chatgpt.com/#settings/Plugins",
-      "https://github.com/jiezeng2004-design/PatchWarden",
+      "https://github.com/yistar04/PatchWarden",
     ]) assert.equal(isAllowedExternalNavigation(url), true, url);
     for (const url of [
       "http://github.com/example",

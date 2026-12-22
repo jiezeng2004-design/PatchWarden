@@ -994,7 +994,7 @@ utils/platform.ts        ◀── runtimeGuard / pathGuard / config
 ### 8.2 从源码运行（推荐）
 
 ```powershell
-git clone https://github.com/jiezeng2004-design/PatchWarden.git
+git clone https://github.com/yistar04/PatchWarden.git
 cd .\PatchWarden
 npm.cmd ci
 npm.cmd run build

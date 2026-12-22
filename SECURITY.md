@@ -4,7 +4,7 @@
 
 Do not open a public issue for suspected vulnerabilities or leaked credentials. Use GitHub's private security advisory form:
 
-https://github.com/jiezeng2004-design/PatchWarden/security/advisories/new
+https://github.com/yistar04/PatchWarden/security/advisories/new
 
 Include the affected version, a minimal reproduction, impact, and suggested mitigation. Remove real keys, tokens, cookies, local paths, and private task data before submitting.
 

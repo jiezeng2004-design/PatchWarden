@@ -6,12 +6,12 @@ claiming adoption that has not happened yet.
 
 ## Project
 
-- Repository: https://github.com/jiezeng2004-design/PatchWarden
+- Repository: https://github.com/yistar04/PatchWarden
 - Package: `patchwarden`
 - License: MIT
 - Primary language: TypeScript
 - Runtime: Node.js 18+
-- Primary maintainer: `jiezeng2004-design`
+- Primary maintainer: `yistar04`
 
 PatchWarden is a local-first MCP safety and verification layer for AI coding
 agents. It lets ChatGPT, Codex, OpenCode, or another MCP client plan and review
@@ -58,7 +58,7 @@ evidence packs.
 
 Remote snapshot checked on 2026-07-30:
 
-- GitHub repository: `jiezeng2004-design/PatchWarden`
+- GitHub repository: `yistar04/PatchWarden`
 - Stars: 2
 - Forks: 0
 - Open issues: 5
