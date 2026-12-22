@@ -4,9 +4,9 @@
   <a href="./README.en.md">English</a> · <strong>简体中文</strong>
 </p>
 
-[![最新版本](https://img.shields.io/github/v/release/jiezeng2004-design/PatchWarden?label=release)](https://github.com/jiezeng2004-design/PatchWarden/releases/latest)
+[![最新版本](https://img.shields.io/github/v/release/yistar04/PatchWarden?label=release)](https://github.com/yistar04/PatchWarden/releases/latest)
 [![Node.js >= 20](https://img.shields.io/badge/Node.js-%3E%3D20-339933.svg)](https://nodejs.org/)
-[![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4.svg)](https://github.com/jiezeng2004-design/PatchWarden/releases/latest)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4.svg)](https://github.com/yistar04/PatchWarden/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > **让 ChatGPT 规划，本地 Agent 执行，但别把整台电脑直接交给它。**
@@ -15,10 +15,10 @@
 
 它不是通用远程 Shell，而是一条 **受控、可验证、可审计的 Agent 执行通道**。
 
-[下载最新 Windows 版本](https://github.com/jiezeng2004-design/PatchWarden/releases/latest) · [快速开始](#5-分钟快速上手) · [连接 ChatGPT](#连接-chatgpt) · [安全边界](#安全边界)
+[下载最新 Windows 版本](https://github.com/yistar04/PatchWarden/releases/latest) · [快速开始](#5-分钟快速上手) · [连接 ChatGPT](#连接-chatgpt) · [安全边界](#安全边界)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jiezeng2004-design/PatchWarden/main/docs/assets/PatchWarden_Demo_Highlight.gif" width="800" alt="PatchWarden workflow demo">
+  <img src="https://raw.githubusercontent.com/yistar04/PatchWarden/main/docs/assets/PatchWarden_Demo_Highlight.gif" width="800" alt="PatchWarden workflow demo">
 </p>
 
 <p align="center"><sub>真实工作流演示。敏感信息已遮挡。</sub></p>
@@ -74,7 +74,7 @@ PatchWarden 就是为这种工作流做的。
 
 ### 1. 下载
 
-从 [Latest Release](https://github.com/jiezeng2004-design/PatchWarden/releases/latest) 下载 Windows x64 安装版或便携版。
+从 [Latest Release](https://github.com/yistar04/PatchWarden/releases/latest) 下载 Windows x64 安装版或便携版。
 
 当前安装包若未代码签名，Windows SmartScreen 可能提示未知发布者。请先用同一 Release 中的 SHA-256 校验文件核对安装包。
 

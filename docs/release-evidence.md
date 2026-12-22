@@ -14,7 +14,7 @@ Remote facts checked again on 2026-07-30 after the v1.6.7 release completed.
 | Tag peeled commit | `4c8f66e0461d3460886bca8c3f17c3c4fbdc5e18` |
 | Local `package.json` | `patchwarden@1.7.2` (unreleased candidate) |
 | GitHub latest release | `v1.7.0` |
-| GitHub release URL | https://github.com/jiezeng2004-design/PatchWarden/releases/tag/v1.7.0 |
+| GitHub release URL | https://github.com/yistar04/PatchWarden/releases/tag/v1.7.0 |
 | GitHub release published at | `2026-07-28T10:21:44Z` |
 | GitHub release state | non-draft, non-prerelease |
 | GitHub release target | `69103b2b649e31ee2a8014f5d20616c5ad6b68ba` |
@@ -52,11 +52,11 @@ and must not be substituted for these assets.
 Windows PowerShell:
 
 ```powershell
-gh repo view jiezeng2004-design/PatchWarden --json nameWithOwner,stargazerCount,forkCount,issues,pullRequests,defaultBranchRef,pushedAt,url,description,licenseInfo,repositoryTopics,latestRelease,hasDiscussionsEnabled,hasIssuesEnabled,securityPolicyUrl
+gh repo view yistar04/PatchWarden --json nameWithOwner,stargazerCount,forkCount,issues,pullRequests,defaultBranchRef,pushedAt,url,description,licenseInfo,repositoryTopics,latestRelease,hasDiscussionsEnabled,hasIssuesEnabled,securityPolicyUrl
 git ls-remote origin refs/heads/main refs/tags/v1.6.7 'refs/tags/v1.6.7^{}'
-gh release view v1.6.7 --repo jiezeng2004-design/PatchWarden --json tagName,name,publishedAt,isDraft,isPrerelease,url,targetCommitish,assets
-gh release view --repo jiezeng2004-design/PatchWarden --json tagName,name,publishedAt,isDraft,isPrerelease,url,targetCommitish
-gh api repos/jiezeng2004-design/PatchWarden/releases/tags/v1.6.7 --jq '{tag_name: .tag_name, target_commitish: .target_commitish, draft: .draft, prerelease: .prerelease, published_at: .published_at, assets: [.assets[] | {name: .name, size: .size, digest: .digest, state: .state}]}'
+gh release view v1.6.7 --repo yistar04/PatchWarden --json tagName,name,publishedAt,isDraft,isPrerelease,url,targetCommitish,assets
+gh release view --repo yistar04/PatchWarden --json tagName,name,publishedAt,isDraft,isPrerelease,url,targetCommitish
+gh api repos/yistar04/PatchWarden/releases/tags/v1.6.7 --jq '{tag_name: .tag_name, target_commitish: .target_commitish, draft: .draft, prerelease: .prerelease, published_at: .published_at, assets: [.assets[] | {name: .name, size: .size, digest: .digest, state: .state}]}'
 npm.cmd view patchwarden@1.6.7 version dist-tags.latest gitHead time.1.6.7 dist.shasum dist.integrity --json
 npm.cmd view patchwarden version dist-tags --json
 ```

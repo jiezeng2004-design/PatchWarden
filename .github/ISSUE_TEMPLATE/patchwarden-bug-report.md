@@ -34,7 +34,7 @@ What actually happened?
 
 ## Logs or Screenshots
 
-Paste only redacted logs/error output (remove API keys, tokens, cookies, `.env` contents, and other secrets). For security vulnerabilities, use https://github.com/jiezeng2004-design/PatchWarden/security/advisories/new.
+Paste only redacted logs/error output (remove API keys, tokens, cookies, `.env` contents, and other secrets). For security vulnerabilities, use https://github.com/yistar04/PatchWarden/security/advisories/new.
 
 ## Additional Context
 

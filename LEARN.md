@@ -83,7 +83,7 @@ examples.
 ## Step 1: Clone and inspect the project
 
 ```powershell
-git clone https://github.com/jiezeng2004-design/PatchWarden.git
+git clone https://github.com/yistar04/PatchWarden.git
 cd .\PatchWarden
 ```
 

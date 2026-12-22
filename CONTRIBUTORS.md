@@ -1,7 +1,7 @@
 # Contributors
 
 PatchWarden is maintained by
-[@jiezeng2004-design](https://github.com/jiezeng2004-design).
+[@yistar04](https://github.com/yistar04).
 
 ## AI engineering collaboration
 

@@ -1,6 +1,6 @@
 # PatchWarden Governance
 
-PatchWarden is currently maintained by `jiezeng2004-design`.
+PatchWarden is currently maintained by `yistar04`.
 
 ## Maintainer Responsibilities
 

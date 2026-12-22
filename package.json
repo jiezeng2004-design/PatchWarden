@@ -120,11 +120,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jiezeng2004-design/PatchWarden.git"
+    "url": "git+https://github.com/yistar04/PatchWarden.git"
   },
   "bugs": {
-    "url": "https://github.com/jiezeng2004-design/PatchWarden/issues"
+    "url": "https://github.com/yistar04/PatchWarden/issues"
   },
-  "homepage": "https://github.com/jiezeng2004-design/PatchWarden#readme",
+  "homepage": "https://github.com/yistar04/PatchWarden#readme",
   "license": "MIT"
 }
